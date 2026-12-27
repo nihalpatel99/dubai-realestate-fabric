@@ -1,5 +1,6 @@
 # dubai-realestate-fabric
 
+demo: https://drive.google.com/file/d/1kHD9NI1oLfty_Y2gsxYYpQnhQoGIe0BJ/view?usp=sharing
 Layer	Lakehouse	What happens
 Bronze	lh_bronze	Loads the CSV unchanged, with every column as text, plus the source file, ingestion time and load date
 Silver	lh_silver	Sets data types, removes duplicates, validates rows, quarantines failures and merges the rest
